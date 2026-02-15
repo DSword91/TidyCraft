@@ -1,0 +1,68 @@
+[size=6][b]TidyCraft - 地面清扫大师[/b][/size]
+[size=3]轻量级地面垃圾清扫插件 | Spigot 1.20.1[/size]
+
+[hr]
+
+[size=5][b]📌 插件介绍[/b][/size]
+
+TidyCraft 是一款专为 Spigot 1.20.1 打造的地面清扫插件。
+它可以自动或手动清理服务器中散落的掉落物和无用生物，有效减轻服务器负担。
+采用[b]分批处理[/b]技术，即使清理大量实体也不会造成卡服。
+
+[size=5][b]⭐ 核心功能[/b][/size]
+
+[list]
+[*][b]自动定时清扫[/b] — 默认每5分钟自动清扫，间隔可配置
+[*][b]倒计时公告[/b] — 清扫前全服广播倒计时（10, 5, 4, 3, 2, 1秒）
+[*][b]黑白名单系统[/b] — 物品和生物各自独立配置，支持黑名单/白名单两种模式
+[*][b]分批不卡服[/b] — 每tick限量处理，告别清扫卡顿
+[*][b]智能保护[/b] — 命名生物、驯服动物、村民、骑乘实体等始终受保护
+[*][b]完整命令[/b] — 手动清扫、即时清扫、状态查看、配置重载
+[*][b]Tab补全[/b] — 命令输入自动补全提示
+[/list]
+
+[size=5][b]📋 命令与权限[/b][/size]
+
+[table]
+[tr][td][b]命令[/b][/td][td][b]说明[/b][/td][td][b]权限[/b][/td][/tr]
+[tr][td]/tc help[/td][td]显示帮助[/td][td]tidycraft.use[/td][/tr]
+[tr][td]/tc clean[/td][td]手动清扫（含倒计时）[/td][td]tidycraft.clean[/td][/tr]
+[tr][td]/tc cleanitems[/td][td]立即清扫物品[/td][td]tidycraft.clean[/td][/tr]
+[tr][td]/tc cleanmobs[/td][td]立即清扫生物[/td][td]tidycraft.clean[/td][/tr]
+[tr][td]/tc status[/td][td]查看状态[/td][td]tidycraft.admin[/td][/tr]
+[tr][td]/tc reload[/td][td]重载配置[/td][td]tidycraft.admin[/td][/tr]
+[/table]
+
+[size=5][b]⚙️ 配置说明[/b][/size]
+
+[list]
+[*][b]黑名单模式[/b]（默认）：清理所有物品/生物，除了黑名单中列出的
+[*][b]白名单模式[/b]：只清理白名单中列出的物品/生物
+[*]默认黑名单已预置钻石、下界合金、鞘翅等贵重物品保护
+[*]默认黑名单已预置铁傀儡、猫、狼、马等友好生物保护
+[*]所有提示消息均可自定义，支持颜色代码
+[/list]
+
+[size=5][b]📦 安装方法[/b][/size]
+
+[list=1]
+[*]下载 TidyCraft-1.0.0.jar
+[*]放入服务器 plugins/ 目录
+[*]重启服务器
+[*]按需修改 plugins/TidyCraft/config.yml
+[*]使用 /tc reload 重载配置
+[/list]
+
+[size=5][b]📝 环境要求[/b][/size]
+
+[list]
+[*]Minecraft 1.20.1
+[*]Spigot / Paper 服务端
+[*]Java 17+
+[/list]
+
+[size=5][b]🔗 开源地址[/b][/size]
+
+GitHub: https://github.com/DSword91/TidyCraft
+
+[size=4][color=gray]如有问题或建议欢迎回帖反馈！[/color][/size]

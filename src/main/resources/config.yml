@@ -1,0 +1,96 @@
+# ============================================
+#        TidyCraft - 地面清扫大师 配置文件
+# ============================================
+
+# 自动清扫设置
+auto-clean:
+  # 是否启用自动清扫
+  enabled: true
+  # 自动清扫间隔（秒）
+  interval-seconds: 300
+  # 清扫前倒计时（秒），设置为0则无倒计时直接清扫
+  countdown-seconds: 10
+
+# 物品清扫设置
+clean-items:
+  # 是否启用物品清扫
+  enabled: true
+  # 是否使用白名单模式
+  # false = 黑名单模式（清扫除黑名单外的所有物品）
+  # true = 白名单模式（只清扫白名单内的物品）
+  use-whitelist: false
+  # 每tick处理的物品数量（越小越不卡，但清扫越慢）
+  items-per-tick: 50
+  # 黑名单 - 这些物品不会被清扫（黑名单模式下生效）
+  # 使用Spigot Material名称，参考: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+  blacklist:
+    - DIAMOND
+    - DIAMOND_BLOCK
+    - NETHERITE_INGOT
+    - NETHERITE_BLOCK
+    - ENCHANTED_GOLDEN_APPLE
+    - NETHER_STAR
+    - ELYTRA
+    - DRAGON_EGG
+    - BEACON
+    - TOTEM_OF_UNDYING
+    - SHULKER_BOX
+  # 白名单 - 只有这些物品会被清扫（白名单模式下生效）
+  whitelist:
+    - DIRT
+    - COBBLESTONE
+    - ROTTEN_FLESH
+    - SPIDER_EYE
+    - BONE
+    - ARROW
+    - STRING
+
+# 生物清扫设置
+clean-mobs:
+  # 是否启用生物清扫
+  enabled: true
+  # 是否使用白名单模式
+  # false = 黑名单模式（清扫除黑名单外的所有怪物/动物）
+  # true = 白名单模式（只清扫白名单内的生物）
+  use-whitelist: false
+  # 每tick处理的生物数量
+  mobs-per-tick: 30
+  # 黑名单 - 这些生物不会被清扫（黑名单模式下生效）
+  # 注意：玩家、村民、命名生物、驯服生物、骑乘生物 始终受保护
+  # 使用Spigot EntityType名称
+  blacklist:
+    - IRON_GOLEM
+    - SNOWMAN
+    - CAT
+    - WOLF
+    - PARROT
+    - HORSE
+    - DONKEY
+    - MULE
+    - LLAMA
+    - BEE
+    - AXOLOTL
+    - FOX
+    - ALLAY
+    - SNIFFER
+    - CAMEL
+  # 白名单 - 只有这些生物会被清扫（白名单模式下生效）
+  whitelist:
+    - ZOMBIE
+    - SKELETON
+    - CREEPER
+    - SPIDER
+    - CAVE_SPIDER
+
+# 消息设置（支持 & 颜色代码）
+messages:
+  # 消息前缀
+  prefix: "&8[&aTidyCraft&8] &r"
+  # 倒计时提示 {seconds} 会被替换为剩余秒数
+  countdown: "&e{seconds} &7秒后将清扫地面垃圾..."
+  # 物品清扫完成提示
+  clean-complete-items: "&a成功清理了 &f{count} &a个地面物品！"
+  # 生物清扫完成提示
+  clean-complete-mobs: "&a成功清理了 &f{count} &a个无用生物！"
+  # 总清扫完成提示 {items} 和 {mobs} 会被替换
+  clean-complete-all: "&a本次清扫完成！共清理 &f{items} &a个物品和 &f{mobs} &a个生物。"
